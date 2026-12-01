@@ -187,6 +187,35 @@
       display: none;
     }
 
+/* MOBILE HERO SPACING FIX */
+@media (max-width: 640px) {
+
+  #hero {
+    min-height: auto !important;
+    height: auto !important;
+    align-items: flex-start !important;
+    padding-top: 5rem !important;
+    padding-bottom: 3rem !important;
+  }
+
+  #hero > .relative.z-10 > .grid {
+    gap: 1.5rem !important;
+    align-items: start !important;
+  }
+
+  #hero .glass-card {
+    max-width: 340px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 380px) {
+  #hero h1 {
+    font-size: 2.15rem;
+  }
+}
+
     @media (prefers-reduced-motion: reduce) {
       .reveal {
         opacity: 1 !important;
